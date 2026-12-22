@@ -1,0 +1,239 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="text-black-500">
+
+    <!-- Header & Navbar -->
+    <header class="bg-yellow-950 text-white px-[30px] py-[5px] flex justify-between items-center">
+
+        <div>
+       
+
+            <h2 class="text-2xl font-sans">Preota Saha</h2>
+            <p>CSE Student | Web Developer</p>
+        </div>
+
+        <nav class="flex gap-[25px]">
+            <a href="#home" class="text-white no-underline hover:text-blue-300">Home</a>
+            <a href="#about" class="text-white no-underline hover:text-blue-300">About</a>
+            <a href="#skills" class="text-white no-underline hover:text-blue-300">Skills</a>
+            <a href="#education" class="text-white no-underline hover:text-blue-300">Education</a>
+            <a href="#contact" class="text-white no-underline hover:text-blue-300">Contact</a>
+        </nav>
+
+    </header>
+
+
+    <!-- Home Section -->
+    <section id="home" class="bg-amber-50 px-[30px] py-[50px]">
+
+        <h2 class="text-2xl font-bold">Home</h2>
+
+        <div class="flex items-center gap-[30px] mt-[15px]">
+
+            <img src="image/profile.png" alt="My Profile"
+                 class="w-[150px] h-[150px] rounded-[10px] object-cover">
+
+            <div>
+                <h2 class="text-2xl font-bold text-amber-950 mb-[10px]">
+                    Hello, I am Preota Saha.
+                </h2>
+
+                <p class="mb-[15px]">
+                    I am a CSE Student and Aspiring Web Developer.
+                </p>
+
+                <button type="button"
+                    class="bg-yellow-950 text-white px-[30px] py-[10px] rounded-[10px]">
+                    Contact Me
+                </button>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- About Section -->
+    <section id="about" class="bg-orange-50 px-[30px] py-[25px] mt-[15px]">
+
+        <h2 class="text-2xl font-bold text-amber-950 mb-[15px]">
+            About Me
+        </h2>
+
+        <p class="leading-[1.6]">
+            I am a Computer Science and Engineering student passionate about web development.
+            Currently learning HTML, CSS, and UI/UX Design, I enjoy turning creative ideas
+            into functional and user-friendly digital experiences.
+        </p>
+
+    </section>
+
+
+    <!-- Skills Section -->
+    <section id="skills" class="bg-orange-50 p-[30px] mt-[15px]">
+
+        <h2 class="text-2xl font-bold text-amber-950 mb-[8px]">
+            Skills
+        </h2>
+
+        <div class="mb-[8px]">
+
+            <p class="flex gap-[10px] text-base">
+                <b class="text-black-500 w-[100px]">HTML</b>
+                <span class="text-black-600]">Webpage Structure</span>
+            </p>
+
+            <p class="flex gap-[10px] text-base">
+                <b class="text-black-500 w-[100px]">CSS</b>
+                <span class="text-black-600">Webpage Styling</span>
+            </p>
+
+            <p class="flex gap-[10px] text-base">
+                <b class="text-black-500 w-[100px]">JavaScript</b>
+                <span class="text-black-600">Web Interactivity</span>
+            </p>
+
+            <p class="flex gap-[10px] text-base">
+                <b class="text-black-500 w-[100px]">Figma</b>
+                <span class="text-black-600">UI/UX Design</span>
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- Education Section -->
+    <section id="education" class="bg-orange-50 p-[30px] mt-[15px]">
+
+        <h2 class="text-2xl font-bold text-amber-950 mb-[10px]">
+            Education
+        </h2>
+
+        <div class="flex flex-col gap-[5px]">
+
+            <div class="p-[10px] border-b border-[#b0adad]">
+                <h3 class="text-lg font-bold text-black-600 mb-[5px]">
+                    B.Sc. in Computer Science & Engineering
+                </h3>
+
+                <p class="text-black-600 mb-[5px]">
+                    Northern University of Business & Technology
+                    <span>(2023 to Present)</span>
+                </p>
+            </div>
+
+
+            <div class="p-[10px] border-b border-[#b0adad]">
+                <h3 class="text-lg font-bold text-black-600 mb-[5px]">
+                    Higher Secondary Certificate (HSC)
+                </h3>
+
+                <p class="text-black-600 mb-[5px]">
+                    Govt Pioneer Girls College
+                    <span>(2021 with GPA 5.00)</span>
+                </p>
+            </div>
+
+
+            <div class="p-[10px] border-b border-[#b0adad]">
+                <h3 class="text-lg font-bold text-black-600 mb-[5px]">
+                    Secondary School Certificate (SSC)
+                </h3>
+
+                <p class="text-black-600 mb-[5px]">
+                    Coronation girls high school
+                    <span>(2019 with GPA 5.00)</span>
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Contact Section -->
+    <section id="contact" class="bg-orange-50 p-[30px] mt-[15px]">
+
+        <h2 class="text-2xl font-bold text-amber-950 mb-[15px]">
+            Contact Me
+        </h2>
+
+        <form class="flex flex-col gap-[10px] max-w-[500px]">
+
+            <div class="flex items-start gap-[20px]">
+                <label for="name" class="w-[80px] font-bold">Name:</label>
+
+                <input type="text" id="name" placeholder="Enter your name"
+                    class="w-[350px] p-[8px] border border-gray-300 rounded-[5px]">
+            </div>
+
+
+            <div class="flex items-start gap-[20px]">
+                <label for="email" class="w-[80px] font-bold">Email:</label>
+
+                <input type="email" id="email" placeholder="Enter your email"
+                    class="w-[350px] p-[8px] border border-gray-300 rounded-[5px]">
+            </div>
+
+
+            <div class="flex items-start gap-[20px]">
+                <label for="message" class="w-[80px] font-bold">Message:</label>
+
+                <textarea id="message" placeholder="Write your message..."
+                    class="w-[350px] p-[12px] text-[15px] border border-gray-300 rounded-[5px]"></textarea>
+            </div>
+
+
+            <div class="flex items-center gap-[8px] mt-[5px]">
+                <label class="w-[80px] font-bold">Gender:</label>
+
+                <input type="radio" id="male" name="gender">
+                <label for="male">Male</label>
+
+                <input type="radio" id="female" name="gender">
+                <label for="female">Female</label>
+
+                <input type="radio" id="other" name="gender">
+                <label for="other">Other</label>
+            </div>
+
+
+            <div class="flex items-center gap-[8px] mt-[5px]">
+                <label class="w-[80px] font-bold">Skills:</label>
+
+                <input type="checkbox" id="html" checked>
+                <label for="html">HTML</label>
+
+                <input type="checkbox" id="css" checked>
+                <label for="css">CSS</label>
+
+                <input type="checkbox" id="javascript">
+                <label for="javascript">JavaScript</label>
+
+                <input type="checkbox" id="react">
+                <label for="react">React</label>
+            </div>
+
+
+            <button type="submit"
+                class="bg-[#245a9c] text-white px-[25px] py-[10px] rounded-[5px] w-fit cursor-pointer">
+                Submit
+            </button>
+
+        </form>
+
+    </section>
+
+</body>
+</html>
